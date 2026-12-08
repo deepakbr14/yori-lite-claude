@@ -13,10 +13,6 @@
 
 Open [Plugins](https://claude.ai/plugins) in Claude.
 
-Repository: `https://github.com/deepakbr14/yori-lite-claude`
-
-[Get help installing Yori Lite](https://yori-prod-e70c6.web.app/#support).
-
 ### Start using Yori Lite
 
 After installing the plugin:
