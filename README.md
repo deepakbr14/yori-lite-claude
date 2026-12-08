@@ -7,18 +7,27 @@
 ## What you need
 
 - Claude, on the web or in the Claude desktop app.
-- The **Google Drive** and **Google Sheets** connectors, connected to the Google account you want her memory in (Customize → Connectors).
+- The **Google Drive** and **Google Sheets** connectors, connected to the Google account where you want to keep your memory. In the current Claude interface, connectors are managed under **Plugins**.
 
 ## Install
 
-1. In Claude, open **Customize** in the left sidebar and go to **Plugins**.
-2. Click **Add** → **Add marketplace** → **Add from a repository**, enter `deepakbr14/yori-lite-claude`, and add it.
-3. Still in Plugins, open **Discover**, find **Yori Lite**, and click **Add**. (Claude asks for two adds: one for the source, one for the plugin.)
-4. Start a new chat and type `/yori-lite hi`.
+Open **Plugins** in Claude's left sidebar, or [claude.ai/plugins](https://claude.ai/plugins). Anthropic has renamed the former Customize page to Plugins; see its [interface-change notice](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page).
 
-The first time, she sets herself up in your Google Drive, tells you what she made, and asks what to call you.
+**Repository installation in the new interface has not yet been verified.** The previous click-by-click instructions used older menus and have been removed. Anthropic's [plugin guide](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) still describes repository marketplaces, but that does not establish that the same controls appear in every current account.
 
-**Updating:** update the plugin from Customize → Plugins, then start a new chat. If her storage needs upgrading, she'll tell you and ask first.
+If your account offers importing a marketplace from a Git repository, this is the repository to enter:
+
+`https://github.com/deepakbr14/yori-lite-claude`
+
+If you cannot find that option, [contact us](https://yori-prod-e70c6.web.app/#support) with a screenshot of the Plugins page rather than following the old menu path. A valid repository manifest alone does not prove installation works in your account.
+
+### Once installed
+
+Start a new chat, type `/`, select the **yori-lite** skill, and say hi. Claude's [plugin guide](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) documents the `/` skill picker.
+
+The first time, Yori Lite sets up its files in your Google Drive and asks what to call you.
+
+**Updating:** use the update option available for the installed plugin on your Plugins page, then start a new chat. The exact update control in the new interface still needs verification.
 
 ## What she keeps in your Google Drive
 
