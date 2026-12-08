@@ -9,25 +9,21 @@
 - Claude, on the web or in the Claude desktop app.
 - The **Google Drive** and **Google Sheets** connectors, connected to the Google account where you want to keep your memory. In the current Claude interface, connectors are managed under **Plugins**.
 
-## Install
+## Setup
 
-Open **Plugins** in Claude's left sidebar, or [claude.ai/plugins](https://claude.ai/plugins). Anthropic has renamed the former Customize page to Plugins; see its [interface-change notice](https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page).
+Open [Plugins](https://claude.ai/plugins) in Claude.
 
-**Repository installation in the new interface has not yet been verified.** The previous click-by-click instructions used older menus and have been removed. Anthropic's [plugin guide](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) still describes repository marketplaces, but that does not establish that the same controls appear in every current account.
+Repository: `https://github.com/deepakbr14/yori-lite-claude`
 
-If your account offers importing a marketplace from a Git repository, this is the repository to enter:
+[Get help installing Yori Lite](https://yori-prod-e70c6.web.app/#support).
 
-`https://github.com/deepakbr14/yori-lite-claude`
+### Start using Yori Lite
 
-If you cannot find that option, [contact us](https://yori-prod-e70c6.web.app/#support) with a screenshot of the Plugins page rather than following the old menu path. A valid repository manifest alone does not prove installation works in your account.
+After installing the plugin:
 
-### Once installed
-
-Start a new chat, type `/`, select the **yori-lite** skill, and say hi. Claude's [plugin guide](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) documents the `/` skill picker.
-
-The first time, Yori Lite sets up its files in your Google Drive and asks what to call you.
-
-**Updating:** use the update option available for the installed plugin on your Plugins page, then start a new chat. The exact update control in the new interface still needs verification.
+1. Connect **Google Drive** and **Google Sheets** to the Google account where you want to keep your memory.
+2. Start a new chat, type `/`, and select **yori-lite**.
+3. Say hi. Yori Lite sets up its files in your Google Drive and asks what to call you.
 
 ## What she keeps in your Google Drive
 
