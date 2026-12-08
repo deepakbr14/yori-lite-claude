@@ -3,10 +3,10 @@
   "previous_version": "0.4.8",
   "version": "0.4.9",
   "previous_five_skill_bytes": 46781,
-  "new_five_skill_bytes": 39538,
-  "new_shared_contract_bytes": 7654,
+  "new_five_skill_bytes": 39628,
+  "new_shared_contract_bytes": 7714,
   "scope": "five SKILL.md files plus shared contract; other task-specific references excluded",
-  "note": "Declared FAST normal route, not measured Claude reads. Fresh-chat retrieval and exceptions may load fast-details; legacy selection loads its own protocol.",
+  "note": "Declared FAST normal route, not measured Claude reads. Fresh-chat retrieval and exceptions may load fast-details; legacy selection loads its own protocol. Technical procedures grouped under docs/technical; byte measurements refreshed after link relocation.",
   "graph_normal_instruction_files": [
     "skills/yori-lite/SKILL.md",
     "skills/yori-lite/references/fast-cortex.md",

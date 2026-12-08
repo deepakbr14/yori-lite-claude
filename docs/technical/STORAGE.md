@@ -1,6 +1,6 @@
 # Readable Google Docs memory protocol — 0.2.6
 
-For `sheets-graph-v1`, use [graph protocol](references/graph-cortex.md) and [Docs-to-Sheets migration](GRAPH_MIGRATION.md). The Docs-specific mechanics below remain unchanged for legacy installations only.
+For `sheets-graph-v1`, use [graph protocol](../../references/graph-cortex.md) and [Docs-to-Sheets migration](GRAPH_MIGRATION.md). The Docs-specific mechanics below remain unchanged for legacy installations only.
 
 Google Drive handles files, scope and config; Google Docs handles authoritative memory bodies. The user reports successful actual-Claude creation, reading, editing an existing document and read-back. Revision preconditions were not confirmed. Inspect actual tools and use the strongest exposed behavior; never invent an API parameter. No new backend, MCP, graph or server is introduced.
 
@@ -10,7 +10,7 @@ Keep Self, People, Knowledge, History and existing file identities. New memory d
 
 History holds committed contribution, prior-state, correction and migration-evidence Docs. Create complete content, verify actual body/parents, then never edit that committed document, even to fix references or technical details. A complete but unverified write may already be committed: uncertain is not permission to rewrite. Initialization of a newly created empty Doc is part of creation only when its exact ID/ownership/empty body/final parent are verified; never commandeer an unknown empty file. With no required-revision guard, initializing one's just-created empty file is permitted with immediate before/after body checks, but an external edit race cannot be excluded. Use atomic create-with-body when supported at the final intended parent; otherwise create empty, place and verify it first, then initialize. Do not write a complete History body at root and later move it as if still uncommitted. Any unexpected nonempty content stops initialization.
 
-Use provider-generated Drive document IDs as canonical identities. A genuine generator exposed by the host may supply a retry token; never handcraft random-looking reference codes. A contribution's returned ID is operation_id for dependent docs; do not backfill it into committed History. Verify every reference's exact ID, kind, scope and body, reusing fresh receipts. Legacy IDs remain valid. Corrections are new linked documents, not silent edits of old evidence. See [integrity](references/memory-integrity.md).
+Use provider-generated Drive document IDs as canonical identities. A genuine generator exposed by the host may supply a retry token; never handcraft random-looking reference codes. A contribution's returned ID is operation_id for dependent docs; do not backfill it into committed History. Verify every reference's exact ID, kind, scope and body, reusing fresh receipts. Legacy IDs remain valid. Corrections are new linked documents, not silent edits of old evidence. See [integrity](../../references/memory-integrity.md).
 
 ## Required order for current-memory changes
 

@@ -89,7 +89,7 @@ class EntryAndInstructionTests(unittest.TestCase):
         self.assertIn('Do not forbid all questions',text)
         self.assertIn("I'd give Aurora a recognizable silhouette",text)
     def test_new_topic_learning_and_verification_not_removed(self):
-        text=(ROOT/'TURN_EFFICIENCY.md').read_text()
+        text=(ROOT/'docs/technical/TURN_EFFICIENCY.md').read_text()
         self.assertIn('No latency target overrides autonomous selective learning',text)
         self.assertIn('contribution create/read-back followed by current-doc create/read-back',text)
         self.assertIn('do not establish a 3-second improvement',text)

@@ -16,7 +16,7 @@ The builder observed a Codex Google Drive profile ID/email/name, not Claude's in
 
 ## Persist a grounded mapping, not a guessed one
 
-Keep an optional readable Recognition section in the appropriate EXISTING People Doc or a verified addendum referencing that same logical People ID. See [template](../templates/participant-recognition.md). Follow STORAGE.md: append an attributed History contribution, snapshot/guard a current edit when supported, otherwise use a body addendum; read back and verify. Do not create a duplicate person or a new registry just to store a key. No write merely for a successful returning greeting.
+Keep an optional readable Recognition section in the appropriate EXISTING People Doc or a verified addendum referencing that same logical People ID. See [template](../templates/participant-recognition.md). Follow docs/technical/STORAGE.md: append an attributed History contribution, snapshot/guard a current edit when supported, otherwise use a body addendum; read back and verify. Do not create a duplicate person or a new registry just to store a key. No write merely for a successful returning greeting.
 
 A mapping needs BOTH an actual current-account signal and evidence linking that account's present speaker to the correct People record: for example, explicit self-identification with sufficient context to resolve that existing participant, or an already verified mapping with no contradiction. Names alone, sole-participant defaults and shared access cannot establish a persistent account binding. If matching an existing person is ambiguous, retain unresolved evidence or ask only when the pending attribution needs it. Do not interrupt an ordinary greeting solely to enroll a mapping.
 

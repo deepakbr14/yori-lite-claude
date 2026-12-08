@@ -2,7 +2,7 @@
 
 Storage dispatch: for `sheets-graph-v1`, apply the semantic rules here through [graph Cortex](graph-cortex.md). Read complete current node heads instead of Docs bodies; persist People recognition in the existing People node, and use immutable graph versions/History instead of Docs edits/addenda. Legacy file/folder/Docs mechanics below apply only to Docs storage. Do not invent a new identity or preference during translation.
 
-These rules apply to Self, People, Knowledge and History. Read [storage](../STORAGE.md) for edit ordering and guard-free addenda. Existing test memories are not manually repaired by a release.
+These rules apply to Self, People, Knowledge and History. Read [storage](../docs/technical/STORAGE.md) for edit ordering and guard-free addenda. Existing test memories are not manually repaired by a release.
 
 ## Claim-level authorship
 
@@ -17,7 +17,7 @@ A request to choose red is not proof that the person's favorite color is red or 
 
 ## Commit boundary
 
-Complete History bodies are immutable after persistence; verification is needed before relying on them, but a lost verification response does not make them editable. Empty document initialization is allowed only under STORAGE.md for one's exact just-created file. No draft label authorizes overwriting nonempty content. Corrections, retractions, reference fixes and outcome notes are new linked records. Do not rename, move, delete or edit committed History. The explicit migration exception adds a body representation to legacy metadata evidence without changing its source; follow MIGRATION.md and preserve exact legacy evidence. Never treat a semantic correction as migration.
+Complete History bodies are immutable after persistence; verification is needed before relying on them, but a lost verification response does not make them editable. Empty document initialization is allowed only under docs/technical/STORAGE.md for one's exact just-created file. No draft label authorizes overwriting nonempty content. Corrections, retractions, reference fixes and outcome notes are new linked records. Do not rename, move, delete or edit committed History. The explicit migration exception adds a body representation to legacy metadata evidence without changing its source; follow docs/technical/MIGRATION.md and preserve exact legacy evidence. Never treat a semantic correction as migration.
 
 No new setup_probe or Cortex README. A genuinely needed disposable capability probe lives outside the Cortex and is cleaned up after verification; do not delete legacy files opportunistically. Existing test information is not evidence about a person or Self.
 

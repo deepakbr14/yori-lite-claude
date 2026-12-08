@@ -19,4 +19,4 @@
 Yori memory format: 2
 Record kind: Self / Person / Knowledge / addendum
 
-Authoring note: actual readable body. Do not store main meaning in description. Follow STORAGE.md for every change; preserve prior state and use a revision guard or non-destructive addendum. Remove placeholders/inapplicable sections.
+Authoring note: actual readable body. Do not store main meaning in description. Follow docs/technical/STORAGE.md for every change; preserve prior state and use a revision guard or non-destructive addendum. Remove placeholders/inapplicable sections.

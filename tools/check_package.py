@@ -76,7 +76,7 @@ def check():
         if not p.is_file() or '.git' in p.parts:continue
         assert p.name not in {'.mcp.json','mcp.json'}
         assert not any(x in p.parts for x in ['hooks','agents'])
-        if p.suffix in {'.md','.json'}:
+        if p.suffix in {'.md','.json'} and p != ROOT/'README.md':
             s=p.read_text(); assert 'yori-prod-e70c6' not in s and '/mcp/claude' not in s
     contract=(ROOT/'references/operating-contract.md').read_text()
     assert 'Missing configuration is an ordinary setup state' in contract

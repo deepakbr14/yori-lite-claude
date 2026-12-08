@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/icon.png" width="120" alt="Yori Lite"></p>
+<p align="center"><img src="docs/logo.svg" width="120" alt="Yori Lite"></p>
 
 # Yori — Exploring the Emergence of Self in AI
 
@@ -20,11 +20,11 @@ Yori is an independent research project. Both plugins are available free of char
 
 **Claude + your Google Drive**
 
-For individuals and teams who want Claude to remember across conversations and share knowledge.
+For individuals, teams and companies who want Claude to remember across conversations and share private knowledge across team or company members.
 
 Saved memories, identity and files stay in **your Google Drive**, under your control. We do not receive or host a copy.
 
-Share your folder with others to work from **one shared Cortex — a single brain**.
+Share your folder with others to work from **one shared Cortex — a single brain**. This is especially useful for companies that want to keep their knowledge in company-controlled Google Drive and make it available to authorized team members. Google Drive sharing permissions determine who can access the saved information.
 
 No Yori account required.
 

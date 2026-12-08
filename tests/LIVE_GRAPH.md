@@ -49,6 +49,6 @@ A single-account simulation is useful but does not pass this acceptance item. Te
 
 ## Migration and rollback
 
-Use a separate disposable Docs fixture with Self, People, Knowledge, History, addenda and corrections. Run GRAPH_MIGRATION.md; compare every full source, identifier, reason and participant mapping. Sources stay unchanged. Missing/ambiguous mappings block activation. Verify repeated staging is idempotent, source changes are detected and graph-only learning is retained when following ROLLBACK.md. Do not change a real user's pointer for this acceptance test.
+Use a separate disposable Docs fixture with Self, People, Knowledge, History, addenda and corrections. Run docs/technical/GRAPH_MIGRATION.md; compare every full source, identifier, reason and participant mapping. Sources stay unchanged. Missing/ambiguous mappings block activation. Verify repeated staging is idempotent, source changes are detected and graph-only learning is retained when following docs/technical/ROLLBACK.md. Do not change a real user's pointer for this acceptance test.
 
 Acceptance remains NOT VALIDATED until actual Claude demonstrates complete memories, explicit edges, one/two-hop traversal, original meaning/correction history, fresh-chat recall, logical retry deduplication and preservation of both users' contributions. Record limitations without substituting a different architecture.

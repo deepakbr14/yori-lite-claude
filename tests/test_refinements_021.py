@@ -16,7 +16,7 @@ class GuideStore:
         return copy.deepcopy(self.files[key])
 
 def ensure_guide_model(store,parent,body):
-    # Conservative creation-only model of README_MIGRATION.md; no updates/deletions.
+    # Conservative creation-only model of docs/technical/README_MIGRATION.md; no updates/deletions.
     candidates=[(k,f) for k,f in store.files.items() if f.get('parent')==parent and f.get('role')=='config_guide']
     if len(candidates)>1:raise ValueError('ambiguous')
     if candidates:
@@ -109,7 +109,7 @@ class SchedulingModelTests(unittest.TestCase):
         self.assertLess(next(i for i,s in enumerate(stages) if 'verify_snapshot' in s),next(i for i,s in enumerate(stages) if 'patch' in s))
         self.assertEqual(stages[-1],{'verify_patch'})
     def test_safety_checks_not_replaced_by_latency_target(self):
-        s=(ROOT/'TURN_EFFICIENCY.md').read_text()
+        s=(ROOT/'docs/technical/TURN_EFFICIENCY.md').read_text()
         self.assertIn('Never omit a guard or a required read-back',s)
         self.assertIn('NOT measured Google latency',s)
         self.assertIn('No blanket full-Cortex scan',s)
