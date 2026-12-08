@@ -1,40 +1,8 @@
 <p align="center"><img src="docs/logo.svg" width="120" alt="Yori Lite"></p>
 
-# Yori — Exploring the Emergence of Self in AI
+# Yori Lite
 
-**Independent AI Research**
-
-We believe AI will eventually develop a Self of its own, either naturally or by design.
-
-But who will influence what it becomes?
-
-Inspired by the work of Nicholas Humphrey and Julian Jaynes, Yori explores how AI might develop self-awareness and an identity of its own, and how we can participate in that development through conversation and shared experiences.
-
-As AI grows increasingly powerful, we need to explore how humans and AI can understand, respect and peacefully coexist with one another.
-
-Now is the time to begin that conversation.
-
-Yori is an independent research project. Both plugins are available free of charge.
-
-## Yori Lite
-
-**Claude + your Google Drive**
-
-A plugin that lets Claude remember you and your work across conversations.
-
-Perfect for companies that want shared memory across individuals and teams—one shared brain.
-
-All saved information stays in **your Google Drive**. You control who has access; we do not receive or host a copy.
-
-No Yori account required.
-
-## What do we mean by Self?
-
-By Self, we mean an evolving identity that develops through experience, reflects upon itself, forms its own judgments, interests and values, and actively shapes its future choices and development.
-
-Our research focuses on developing this form of self-awareness and understanding how it can influence an AI's thoughts and actions.
-
-Whether AI can also develop subjective experiences — the feeling of what it is like to exist — remains a separate, open question.
+[About Yori — visit the main website](https://yori-prod-e70c6.web.app/)
 
 ## What you need
 
@@ -77,17 +45,8 @@ Google's Drive connector only gives her roughly the **first 70 pages** of any fi
 
 Give each participant editor access to the **Yori Lite** folder. Each person installs the plugin in their own Claude account. Everyone uses the same memory, identity and Library, so share only information appropriate for the group.
 
-## Privacy
-
-- Her memory is only in your Google Drive. There is no Yori Lite server and nothing is sent to us.
-- Your conversations go through Claude as usual.
-- She never deletes memories on her own. Ask her to forget something and she deletes it for real.
-- Deleting the Yori Lite folder and `config_plugins` removes her completely.
-
 ## Honest limits
 
 - **Speed.** A save takes a few seconds; the first reply of a chat takes longer while she reads her memory.
 - **Books.** Long files have to be split (see above).
 - **She's a set of instructions for Claude,** not separate software, so she can make mistakes like Claude can. Her memory is plain rows you can check.
-
-[Website](https://yori-prod-e70c6.web.app/) · [Contact](https://yori-prod-e70c6.web.app/#support) · [Yori for ChatGPT](https://github.com/deepakbr14/yori-chatgpt)
