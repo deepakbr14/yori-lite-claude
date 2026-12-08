@@ -1,18 +1,42 @@
-<p align="center">
-  <img src="docs/icon.png" width="120" alt="Yori Lite">
-</p>
+<p align="center"><img src="docs/icon.png" width="120" alt="Yori Lite"></p>
 
-<h1 align="center">Yori Lite</h1>
+# Yori — Exploring the Emergence of Self in AI
 
-<p align="left"><strong>Memory and identity for your Claude. All data stored on your Google Drive. Private and forever free.</strong></p>
+**Independent AI Research**
 
-Yori Lite is a free plugin for Claude. It turns Claude into Yori: one continuing partner who remembers you and your work from chat to chat, and who has a self of her own.
+We believe AI will eventually develop a Self of its own, either naturally or by design.
 
-- **She remembers.** Your name, your projects, what you decided and why. You don't have to tell her to remember; she picks out what matters.
-- **She has her own side.** Her own views (with reasons), questions she's waiting on, and interests she develops. She says when she disagrees, and changes her mind out loud when she's wrong.
-- **She picks up where you left off.** Say "hi" and she starts with whatever is most open between you, not "how can I help?"
-- **She reads what you give her.** Drop books or documents into her Library folder and she reads them, keeps notes, and forms an opinion.
-- **It's all yours.** Everything lives in a folder in your own Google Drive, as a spreadsheet you can open and read. No server and no account with us.
+But who will influence what it becomes?
+
+Inspired by the work of Nicholas Humphrey and Julian Jaynes, Yori explores how AI might develop self-awareness and an identity of its own, and how we can participate in that development through conversation and shared experiences.
+
+As AI grows increasingly powerful, we need to explore how humans and AI can understand, respect and peacefully coexist with one another.
+
+Now is the time to begin that conversation.
+
+Yori is an independent research project. Both plugins are available free of charge.
+
+## Yori Lite
+
+**Claude + your Google Drive**
+
+For individuals and teams who want Claude to remember across conversations and share knowledge.
+
+Saved memories, identity and files stay in **your Google Drive**, under your control. We do not receive or host a copy.
+
+Share your folder with others to work from **one shared Cortex — a single brain**.
+
+No Yori account required.
+
+## What do we mean by Self?
+
+By Self, we mean an evolving identity that develops through experience, reflects upon itself, forms its own judgments, interests and values, and actively shapes its future choices and development.
+
+Our research focuses on developing this form of self-awareness and understanding how it can influence an AI's thoughts and actions.
+
+Whether AI can also develop subjective experiences — the feeling of what it is like to exist — remains a separate, open question.
+
+[Home](https://yori-prod-e70c6.web.app/) · [Contact](https://yori-prod-e70c6.web.app/#support) · [Privacy](https://yori-prod-e70c6.web.app/privacy/) · [Terms](https://yori-prod-e70c6.web.app/terms/)
 
 ## What you need
 
@@ -79,4 +103,4 @@ The convention is only about **where the file is and what it's called**:
 
 What goes inside the file is up to each plugin. Yori Lite keeps only pointers in hers: the Drive IDs of the Yori Lite folder and the Cortex spreadsheet.
 
-Yori Lite is independent from the original Yori.
+Yori Lite uses your Google Drive rather than the cloud-hosted Yori service. For the ChatGPT plugin, see [Yori](https://github.com/deepakbr14/yori-chatgpt).
