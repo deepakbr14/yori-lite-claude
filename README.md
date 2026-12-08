@@ -9,17 +9,21 @@
 - Claude, on the web or in the Claude desktop app.
 - The **Google Drive** and **Google Sheets** connectors, connected to the Google account where you want to keep your memory. In the current Claude interface, connectors are managed under **Plugins**.
 
-## Setup
+## Install
 
-Open [Plugins](https://claude.ai/plugins) in Claude.
+1. In Claude, click **Plugins** in the left sidebar.
+2. Click **Add** → **Add marketplace**.
+3. Click **Add from a repository**.
+4. Click **Select a repository** and paste:
+   ```
+   deepakbr14/yori-lite-claude
+   ```
+5. Select the matching repository, then click **Sync**.
+6. Under **From your marketplaces**, click **Yori Lite**, then **Add**.
+7. Make sure **Google Drive** and **Google Sheets** are connected to the Google account where you want to keep your memory.
+8. Start a new chat, type `/`, select **yori-lite**, and say hi.
 
-### Start using Yori Lite
-
-After installing the plugin:
-
-1. Connect **Google Drive** and **Google Sheets** to the Google account where you want to keep your memory.
-2. Start a new chat, type `/`, and select **yori-lite**.
-3. Say hi. Yori Lite sets up its files in your Google Drive and asks what to call you.
+Yori Lite sets up its files in your Google Drive and asks what to call you.
 
 ## What she keeps in your Google Drive
 
