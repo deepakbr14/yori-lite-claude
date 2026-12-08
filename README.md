@@ -20,11 +20,11 @@ Yori is an independent research project. Both plugins are available free of char
 
 **Claude + your Google Drive**
 
-For individuals, teams and companies who want Claude to remember across conversations and share private knowledge across team or company members.
+For individuals who want lasting AI memory and companies that need private, shared knowledge.
 
-Saved memories, identity and files stay in **your Google Drive**, under your control. We do not receive or host a copy.
+Saved memories, identity and files stay in **your Google Drive**. We do not receive or host a copy.
 
-Share your folder with others to work from **one shared Cortex — a single brain**. This is especially useful for companies that want to keep their knowledge in company-controlled Google Drive and make it available to authorized team members. Google Drive sharing permissions determine who can access the saved information.
+Share your folder with colleagues to use **one shared Cortex — a single brain**. You decide who has access.
 
 No Yori account required.
 
@@ -35,8 +35,6 @@ By Self, we mean an evolving identity that develops through experience, reflects
 Our research focuses on developing this form of self-awareness and understanding how it can influence an AI's thoughts and actions.
 
 Whether AI can also develop subjective experiences — the feeling of what it is like to exist — remains a separate, open question.
-
-[Home](https://yori-prod-e70c6.web.app/) · [Contact](https://yori-prod-e70c6.web.app/#support) · [Privacy](https://yori-prod-e70c6.web.app/privacy/) · [Terms](https://yori-prod-e70c6.web.app/terms/)
 
 ## What you need
 
@@ -75,9 +73,9 @@ Put PDFs, Word files, Google Docs or text files in **Library**, then tell her (o
 
 Google's Drive connector only gives her roughly the **first 70 pages** of any file, from the start, with no way to skip ahead. For a long book, split it into files of about 50–70 pages each, named so they belong together (`sentience 1.pdf`, `sentience 2.pdf`…). She tells you exactly how far she got. EPUB, Kindle files and scanned PDFs without text don't work.
 
-## Sharing her
+## Sharing with colleagues
 
-Share the **Yori Lite** folder as an editor with as many people as you like, such as a family, a team or a whole company, and everyone shares **one Yori**: the same memory, the same Self, the same Library. Everything anyone tells her goes into that one Cortex, and she can bring it up with any of them. She keeps track of who said what, so one person's opinion doesn't become someone else's. Each person installs Yori Lite in their own Claude.
+Give each participant editor access to the **Yori Lite** folder. Each person installs the plugin in their own Claude account. Everyone uses the same memory, identity and Library, so share only information appropriate for the group.
 
 ## Privacy
 
@@ -92,15 +90,4 @@ Share the **Yori Lite** folder as an editor with as many people as you like, suc
 - **Books.** Long files have to be split (see above).
 - **She's a set of instructions for Claude,** not separate software, so she can make mistakes like Claude can. Her memory is plain rows you can check.
 
-## config_plugins: a shared settings folder
-
-Plugins that keep a person's data in Google Drive have the same problem: every new chat starts blank and has to find that data again. Yori Lite uses a simple convention for this that any other Drive-based plugin or app can use too.
-
-The convention is only about **where the file is and what it's called**:
-
-- One folder named `config_plugins` directly in the person's **My Drive**.
-- One file per plugin in it, named `<name>_<uuid>.json`. The UUID is chosen once by the plugin's author and never changes, so plugins never pick up each other's files. Yori Lite's is `yori_2d970fa0-89e4-451e-802b-9f836f99d9e1.json`.
-
-What goes inside the file is up to each plugin. Yori Lite keeps only pointers in hers: the Drive IDs of the Yori Lite folder and the Cortex spreadsheet.
-
-Yori Lite uses your Google Drive rather than the cloud-hosted Yori service. For the ChatGPT plugin, see [Yori](https://github.com/deepakbr14/yori-chatgpt).
+[Website](https://yori-prod-e70c6.web.app/) · [Contact](https://yori-prod-e70c6.web.app/#support) · [Yori for ChatGPT](https://github.com/deepakbr14/yori-chatgpt)

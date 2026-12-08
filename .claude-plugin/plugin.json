@@ -2,7 +2,7 @@
   "name": "yori-lite",
   "displayName": "Yori Lite",
   "version": "0.4.9",
-  "description": "Memory and identity for your Claude. All data stored on your Google Drive. Private and forever free.",
+  "description": "Persistent memory and private company knowledge in your Google Drive.",
   "author": {
     "name": "Deepak Deo"
   },

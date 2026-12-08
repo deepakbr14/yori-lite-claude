@@ -3,12 +3,12 @@
   "owner": {
     "name": "Deepak Deo"
   },
-  "description": "Memory and identity for your Claude. All data stored on your Google Drive. Private and forever free.",
+  "description": "Persistent memory and private company knowledge in your Google Drive.",
   "plugins": [
     {
       "name": "yori-lite",
       "source": "./",
-      "description": "Memory and identity for your Claude. All data stored on your Google Drive. Private and forever free.",
+      "description": "Persistent memory and private company knowledge in your Google Drive.",
       "strict": true
     }
   ]
