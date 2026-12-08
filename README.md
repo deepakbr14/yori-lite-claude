@@ -20,11 +20,11 @@ Yori is an independent research project. Both plugins are available free of char
 
 **Claude + your Google Drive**
 
-For individuals who want lasting AI memory and companies that need private, shared knowledge.
+A plugin that lets Claude remember you and your work across conversations.
 
-Saved memories, identity and files stay in **your Google Drive**. We do not receive or host a copy.
+Perfect for companies that want shared memory across individuals and teams—one shared brain.
 
-Share your folder with colleagues to use **one shared Cortex — a single brain**. You decide who has access.
+All saved information stays in **your Google Drive**. You control who has access; we do not receive or host a copy.
 
 No Yori account required.
 

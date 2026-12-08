@@ -3,12 +3,12 @@
   "owner": {
     "name": "Deepak Deo"
   },
-  "description": "Persistent memory and private company knowledge in your Google Drive.",
+  "description": "Claude memory for individuals and teams, stored in your own Google Drive.",
   "plugins": [
     {
       "name": "yori-lite",
       "source": "./",
-      "description": "Persistent memory and private company knowledge in your Google Drive.",
+      "description": "Claude memory for individuals and teams, stored in your own Google Drive.",
       "strict": true
     }
   ]

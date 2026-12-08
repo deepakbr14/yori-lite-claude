@@ -2,7 +2,7 @@
   "name": "yori-lite",
   "displayName": "Yori Lite",
   "version": "0.4.9",
-  "description": "Persistent memory and private company knowledge in your Google Drive.",
+  "description": "Claude memory for individuals and teams, stored in your own Google Drive.",
   "author": {
     "name": "Deepak Deo"
   },
